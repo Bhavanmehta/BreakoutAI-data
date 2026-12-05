@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-04T19:26:46+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = resistance x 0.94 (~6% below the trigger); relative-strength calls floored at 1.5x the 10-day ATR below the trigger",
+  "ruler_id": "104892c8",
+  "ruler": {
+    "m": "flat",
+    "f": 0.94,
+    "w": 10
+  },
+  "code_rev": "12859e0f4",
+  "graded_under": {
+    "unstamped": 2373,
+    "104892c8": 1466
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 3839,
+  "followed_through": 1396,
+  "hit_rate": 0.364,
+  "pending": 797,
+  "live_calls_logged": 11740,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-11-19",
+      "symbol": "360ONE",
+      "price": 1197.9,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "AARTIPHARM",
+      "price": 1024.6,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "ADANIPOWER",
+      "price": 210.5,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "ARIS",
+      "price": 157.98,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "AUROPHARMA",
+      "price": 1805.7,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "BANKBARODA",
+      "price": 285.9,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CEMPRO",
+      "price": 1378.5,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CHOLAFIN",
+      "price": 1875.0,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CRAFTSMAN",
+      "price": 11930.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "DCBBANK",
+      "price": 235.18,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "EICHERMOT",
+      "price": 8058.5,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "GHCLTEXTIL",
+      "price": 141.98,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "GULFOILLUB",
+      "price": 1150.1,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "HEROMOTOCO",
+      "price": 5556.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "HMAAGRO",
+      "price": 29.34,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "INDHOTEL",
+      "price": 889.65,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "JSWSTEEL",
+      "price": 1336.8,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "LENSKART",
+      "price": 741.65,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "MANKIND",
+      "price": 2629.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "MINDACORP",
+      "price": 753.2,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    }
+  ]
+}

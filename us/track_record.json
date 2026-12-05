@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-05T03:39:10+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = 1.5x the 10-day ATR below the trigger, clamped 4-12% of price",
+  "ruler_id": "8aa28a9c",
+  "ruler": {
+    "m": "atr",
+    "k": 1.5,
+    "lo": 4.0,
+    "hi": 12.0,
+    "w": 10
+  },
+  "code_rev": "12859e0f4",
+  "graded_under": {
+    "unstamped": 15710,
+    "8aa28a9c": 4140
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 19850,
+  "followed_through": 6063,
+  "hit_rate": 0.305,
+  "pending": 3493,
+  "live_calls_logged": 46560,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-11-19",
+      "symbol": "ADMA",
+      "price": 13.34,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "ALGT",
+      "price": 97.07,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "AVPT",
+      "price": 16.94,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CB",
+      "price": 370.11,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CINF",
+      "price": 188.04,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CRT",
+      "price": 13.51,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "CTKB",
+      "price": 6.32,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "DTE",
+      "price": 136.13,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "EFT",
+      "price": 10.54,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "EG",
+      "price": 421.96,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "FWONA",
+      "price": 102.39,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "HIG",
+      "price": 135.58,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "ICCC",
+      "price": 11.17,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "IPAR",
+      "price": 132.94,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "JXG",
+      "price": 13.4,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "KIDS",
+      "price": 32.51,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "LSBK",
+      "price": 18.58,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "MKL",
+      "price": 1951.65,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "NTSK",
+      "price": 24.8,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-19",
+      "symbol": "PHIN",
+      "price": 74.75,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    }
+  ]
+}
