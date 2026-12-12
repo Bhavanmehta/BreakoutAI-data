@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-12T12:04:22+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = 1.5x the 10-day ATR below the trigger, clamped 4-12% of price",
+  "ruler_id": "8aa28a9c",
+  "ruler": {
+    "m": "atr",
+    "k": 1.5,
+    "lo": 4.0,
+    "hi": 12.0,
+    "w": 10
+  },
+  "code_rev": "ec8fff0e4",
+  "graded_under": {
+    "unstamped": 15685,
+    "8aa28a9c": 4601
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 20286,
+  "followed_through": 6160,
+  "hit_rate": 0.304,
+  "pending": 3666,
+  "live_calls_logged": 48449,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-11-27",
+      "symbol": "ACEL",
+      "price": 13.89,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "ACGL",
+      "price": 110.33,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AKR",
+      "price": 21.02,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "ALRM",
+      "price": 67.57,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AMPH",
+      "price": 30.2,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AMPL",
+      "price": 17.64,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "APG",
+      "price": 46.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "APLE",
+      "price": 19.77,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "ASUR",
+      "price": 11.11,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AWK",
+      "price": 153.76,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AZTA",
+      "price": 48.72,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BB",
+      "price": 9.05,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BCBP",
+      "price": 9.14,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BDJ",
+      "price": 9.63,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BGB",
+      "price": 10.99,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BIIB",
+      "price": 264.2,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BNY",
+      "price": 149.66,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BRK-B",
+      "price": 580.79,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BRX",
+      "price": 31.21,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "CBFV",
+      "price": 39.96,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    }
+  ]
+}

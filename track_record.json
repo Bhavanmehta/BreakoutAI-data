@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-11T17:07:06+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = resistance x 0.94 (~6% below the trigger); relative-strength calls floored at 1.5x the 10-day ATR below the trigger",
+  "ruler_id": "104892c8",
+  "ruler": {
+    "m": "flat",
+    "f": 0.94,
+    "w": 10
+  },
+  "code_rev": "ec8fff0e4",
+  "graded_under": {
+    "unstamped": 2380,
+    "104892c8": 1613
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 3993,
+  "followed_through": 1471,
+  "hit_rate": 0.368,
+  "pending": 822,
+  "live_calls_logged": 12259,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-11-27",
+      "symbol": "ABDL",
+      "price": 838.0,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AERONEU",
+      "price": 94.51,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "AETHER",
+      "price": 1761.4,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "ANGELONE",
+      "price": 376.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BALKRISIND",
+      "price": 2360.5,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BANKINDIA",
+      "price": 162.5,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "BEML",
+      "price": 2346.1,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "CDSL",
+      "price": 1453.0,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "CIPLA",
+      "price": 1439.9,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "CUPID",
+      "price": 389.5,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "DBOL",
+      "price": 150.61,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "DLF",
+      "price": 805.45,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "GLENMARK",
+      "price": 2834.9,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "HAL",
+      "price": 5074.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "HDFCBANK",
+      "price": 857.25,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "HEROMOTOCO",
+      "price": 5701.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "HMVL",
+      "price": 102.97,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "JAGRAN",
+      "price": 68.26,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "JLHL",
+      "price": 345.3,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "KPRMILL",
+      "price": 1217.3,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    }
+  ]
+}

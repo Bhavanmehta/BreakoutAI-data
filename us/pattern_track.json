@@ -1,0 +1,1651 @@
+{
+ "generated_at": "2026-12-11",
+ "market": "US",
+ "note": "Forward-only pattern ledger. Nulls are 3 random same-day symbols recorded at log time; timeouts count in the denominator; grid pre-declared (no search on this data). Grading is always on daily bars; 'stop' wins same-bar ties.",
+ "configs": {
+  "w10_fix6": {
+   "window": 10,
+   "band": "fix",
+   "param": 0.06
+  },
+  "w30_fix6": {
+   "window": 30,
+   "band": "fix",
+   "param": 0.06
+  },
+  "w60_fix6": {
+   "window": 60,
+   "band": "fix",
+   "param": 0.06
+  },
+  "w10_atr2": {
+   "window": 10,
+   "band": "atr",
+   "param": 2.0
+  },
+  "w30_atr2": {
+   "window": 30,
+   "band": "atr",
+   "param": 2.0
+  },
+  "w60_atr2": {
+   "window": 60,
+   "band": "atr",
+   "param": 2.0
+  }
+ },
+ "cells": [
+  {
+   "pattern": "Double Top",
+   "timeframe": "daily",
+   "events": 4094,
+   "pending": 1437,
+   "configs": {
+    "w10_fix6": {
+     "n": 3804,
+     "hits": 1279,
+     "null_n": 11457,
+     "null_hits": 4291,
+     "hit_rate": 0.3362,
+     "null_hit_rate": 0.3745,
+     "spread": -0.0383
+    },
+    "w30_fix6": {
+     "n": 3663,
+     "hits": 2019,
+     "null_n": 11117,
+     "null_hits": 6065,
+     "hit_rate": 0.5512,
+     "null_hit_rate": 0.5456,
+     "spread": 0.0056
+    },
+    "w60_fix6": {
+     "n": 3597,
+     "hits": 2169,
+     "null_n": 10966,
+     "null_hits": 6394,
+     "hit_rate": 0.603,
+     "null_hit_rate": 0.5831,
+     "spread": 0.0199
+    },
+    "w10_atr2": {
+     "n": 3756,
+     "hits": 1259,
+     "null_n": 11222,
+     "null_hits": 3796,
+     "hit_rate": 0.3352,
+     "null_hit_rate": 0.3383,
+     "spread": -0.0031
+    },
+    "w30_atr2": {
+     "n": 3583,
+     "hits": 2059,
+     "null_n": 10656,
+     "null_hits": 6011,
+     "hit_rate": 0.5747,
+     "null_hit_rate": 0.5641,
+     "spread": 0.0106
+    },
+    "w60_atr2": {
+     "n": 3569,
+     "hits": 2183,
+     "null_n": 10617,
+     "null_hits": 6342,
+     "hit_rate": 0.6117,
+     "null_hit_rate": 0.5973,
+     "spread": 0.0144
+    }
+   }
+  },
+  {
+   "pattern": "Cup & Handle",
+   "timeframe": "daily",
+   "events": 3200,
+   "pending": 880,
+   "configs": {
+    "w10_fix6": {
+     "n": 3068,
+     "hits": 769,
+     "null_n": 9221,
+     "null_hits": 2600,
+     "hit_rate": 0.2507,
+     "null_hit_rate": 0.282,
+     "spread": -0.0313
+    },
+    "w30_fix6": {
+     "n": 2913,
+     "hits": 994,
+     "null_n": 8940,
+     "null_hits": 3193,
+     "hit_rate": 0.3412,
+     "null_hit_rate": 0.3572,
+     "spread": -0.016
+    },
+    "w60_fix6": {
+     "n": 2905,
+     "hits": 1049,
+     "null_n": 8866,
+     "null_hits": 3326,
+     "hit_rate": 0.3611,
+     "null_hit_rate": 0.3751,
+     "spread": -0.014
+    },
+    "w10_atr2": {
+     "n": 3054,
+     "hits": 693,
+     "null_n": 9139,
+     "null_hits": 1987,
+     "hit_rate": 0.2269,
+     "null_hit_rate": 0.2174,
+     "spread": 0.0095
+    },
+    "w30_atr2": {
+     "n": 2926,
+     "hits": 964,
+     "null_n": 8664,
+     "null_hits": 2853,
+     "hit_rate": 0.3295,
+     "null_hit_rate": 0.3293,
+     "spread": 0.0002
+    },
+    "w60_atr2": {
+     "n": 2921,
+     "hits": 1024,
+     "null_n": 8643,
+     "null_hits": 3045,
+     "hit_rate": 0.3506,
+     "null_hit_rate": 0.3523,
+     "spread": -0.0017
+    }
+   }
+  },
+  {
+   "pattern": "Bear Flag",
+   "timeframe": "daily",
+   "events": 3061,
+   "pending": 1236,
+   "configs": {
+    "w10_fix6": {
+     "n": 2941,
+     "hits": 1457,
+     "null_n": 8623,
+     "null_hits": 3484,
+     "hit_rate": 0.4954,
+     "null_hit_rate": 0.404,
+     "spread": 0.0914
+    },
+    "w30_fix6": {
+     "n": 2902,
+     "hits": 1650,
+     "null_n": 8289,
+     "null_hits": 4544,
+     "hit_rate": 0.5686,
+     "null_hit_rate": 0.5482,
+     "spread": 0.0204
+    },
+    "w60_fix6": {
+     "n": 2899,
+     "hits": 1663,
+     "null_n": 8139,
+     "null_hits": 4711,
+     "hit_rate": 0.5736,
+     "null_hit_rate": 0.5788,
+     "spread": -0.0052
+    },
+    "w10_atr2": {
+     "n": 2777,
+     "hits": 965,
+     "null_n": 8376,
+     "null_hits": 3065,
+     "hit_rate": 0.3475,
+     "null_hit_rate": 0.3659,
+     "spread": -0.0184
+    },
+    "w30_atr2": {
+     "n": 2533,
+     "hits": 1447,
+     "null_n": 7749,
+     "null_hits": 4423,
+     "hit_rate": 0.5713,
+     "null_hit_rate": 0.5708,
+     "spread": 0.0005
+    },
+    "w60_atr2": {
+     "n": 2521,
+     "hits": 1533,
+     "null_n": 7695,
+     "null_hits": 4585,
+     "hit_rate": 0.6081,
+     "null_hit_rate": 0.5958,
+     "spread": 0.0123
+    }
+   }
+  },
+  {
+   "pattern": "Falling Wedge",
+   "timeframe": "daily",
+   "events": 2700,
+   "pending": 933,
+   "configs": {
+    "w10_fix6": {
+     "n": 2533,
+     "hits": 865,
+     "null_n": 7486,
+     "null_hits": 2209,
+     "hit_rate": 0.3415,
+     "null_hit_rate": 0.2951,
+     "spread": 0.0464
+    },
+    "w30_fix6": {
+     "n": 2511,
+     "hits": 1061,
+     "null_n": 7257,
+     "null_hits": 2770,
+     "hit_rate": 0.4225,
+     "null_hit_rate": 0.3817,
+     "spread": 0.0408
+    },
+    "w60_fix6": {
+     "n": 2484,
+     "hits": 1068,
+     "null_n": 7132,
+     "null_hits": 2841,
+     "hit_rate": 0.43,
+     "null_hit_rate": 0.3983,
+     "spread": 0.0317
+    },
+    "w10_atr2": {
+     "n": 2430,
+     "hits": 703,
+     "null_n": 7291,
+     "null_hits": 1893,
+     "hit_rate": 0.2893,
+     "null_hit_rate": 0.2596,
+     "spread": 0.0297
+    },
+    "w30_atr2": {
+     "n": 2323,
+     "hits": 936,
+     "null_n": 6935,
+     "null_hits": 2610,
+     "hit_rate": 0.4029,
+     "null_hit_rate": 0.3764,
+     "spread": 0.0265
+    },
+    "w60_atr2": {
+     "n": 2317,
+     "hits": 951,
+     "null_n": 6917,
+     "null_hits": 2690,
+     "hit_rate": 0.4104,
+     "null_hit_rate": 0.3889,
+     "spread": 0.0215
+    }
+   }
+  },
+  {
+   "pattern": "Rectangle Range",
+   "timeframe": "daily",
+   "events": 2664,
+   "pending": 868,
+   "configs": {
+    "w10_fix6": {
+     "n": 2476,
+     "hits": 635,
+     "null_n": 7555,
+     "null_hits": 2578,
+     "hit_rate": 0.2565,
+     "null_hit_rate": 0.3412,
+     "spread": -0.0847
+    },
+    "w30_fix6": {
+     "n": 2374,
+     "hits": 1030,
+     "null_n": 7379,
+     "null_hits": 3394,
+     "hit_rate": 0.4339,
+     "null_hit_rate": 0.46,
+     "spread": -0.0261
+    },
+    "w60_fix6": {
+     "n": 2293,
+     "hits": 1094,
+     "null_n": 7215,
+     "null_hits": 3509,
+     "hit_rate": 0.4771,
+     "null_hit_rate": 0.4863,
+     "spread": -0.0092
+    },
+    "w10_atr2": {
+     "n": 2500,
+     "hits": 814,
+     "null_n": 7409,
+     "null_hits": 2333,
+     "hit_rate": 0.3256,
+     "null_hit_rate": 0.3149,
+     "spread": 0.0107
+    },
+    "w30_atr2": {
+     "n": 2423,
+     "hits": 1142,
+     "null_n": 7116,
+     "null_hits": 3332,
+     "hit_rate": 0.4713,
+     "null_hit_rate": 0.4682,
+     "spread": 0.0031
+    },
+    "w60_atr2": {
+     "n": 2416,
+     "hits": 1159,
+     "null_n": 7079,
+     "null_hits": 3450,
+     "hit_rate": 0.4797,
+     "null_hit_rate": 0.4874,
+     "spread": -0.0077
+    }
+   }
+  },
+  {
+   "pattern": "Bull Flag",
+   "timeframe": "daily",
+   "events": 1553,
+   "pending": 581,
+   "configs": {
+    "w10_fix6": {
+     "n": 1492,
+     "hits": 486,
+     "null_n": 4483,
+     "null_hits": 1175,
+     "hit_rate": 0.3257,
+     "null_hit_rate": 0.2621,
+     "spread": 0.0636
+    },
+    "w30_fix6": {
+     "n": 1421,
+     "hits": 569,
+     "null_n": 4315,
+     "null_hits": 1434,
+     "hit_rate": 0.4004,
+     "null_hit_rate": 0.3323,
+     "spread": 0.0681
+    },
+    "w60_fix6": {
+     "n": 1406,
+     "hits": 582,
+     "null_n": 4278,
+     "null_hits": 1505,
+     "hit_rate": 0.4139,
+     "null_hit_rate": 0.3518,
+     "spread": 0.0621
+    },
+    "w10_atr2": {
+     "n": 1466,
+     "hits": 327,
+     "null_n": 4401,
+     "null_hits": 917,
+     "hit_rate": 0.2231,
+     "null_hit_rate": 0.2084,
+     "spread": 0.0147
+    },
+    "w30_atr2": {
+     "n": 1302,
+     "hits": 465,
+     "null_n": 4035,
+     "null_hits": 1294,
+     "hit_rate": 0.3571,
+     "null_hit_rate": 0.3207,
+     "spread": 0.0364
+    },
+    "w60_atr2": {
+     "n": 1286,
+     "hits": 503,
+     "null_n": 4025,
+     "null_hits": 1375,
+     "hit_rate": 0.3911,
+     "null_hit_rate": 0.3416,
+     "spread": 0.0495
+    }
+   }
+  },
+  {
+   "pattern": "Double Bottom",
+   "timeframe": "daily",
+   "events": 1439,
+   "pending": 514,
+   "configs": {
+    "w10_fix6": {
+     "n": 1330,
+     "hits": 368,
+     "null_n": 4040,
+     "null_hits": 1182,
+     "hit_rate": 0.2767,
+     "null_hit_rate": 0.2926,
+     "spread": -0.0159
+    },
+    "w30_fix6": {
+     "n": 1302,
+     "hits": 479,
+     "null_n": 3939,
+     "null_hits": 1478,
+     "hit_rate": 0.3679,
+     "null_hit_rate": 0.3752,
+     "spread": -0.0073
+    },
+    "w60_fix6": {
+     "n": 1296,
+     "hits": 489,
+     "null_n": 3894,
+     "null_hits": 1532,
+     "hit_rate": 0.3773,
+     "null_hit_rate": 0.3934,
+     "spread": -0.0161
+    },
+    "w10_atr2": {
+     "n": 1323,
+     "hits": 296,
+     "null_n": 3895,
+     "null_hits": 989,
+     "hit_rate": 0.2237,
+     "null_hit_rate": 0.2539,
+     "spread": -0.0302
+    },
+    "w30_atr2": {
+     "n": 1268,
+     "hits": 424,
+     "null_n": 3714,
+     "null_hits": 1351,
+     "hit_rate": 0.3344,
+     "null_hit_rate": 0.3638,
+     "spread": -0.0294
+    },
+    "w60_atr2": {
+     "n": 1265,
+     "hits": 438,
+     "null_n": 3698,
+     "null_hits": 1413,
+     "hit_rate": 0.3462,
+     "null_hit_rate": 0.3821,
+     "spread": -0.0359
+    }
+   }
+  },
+  {
+   "pattern": "Double Top",
+   "timeframe": "weekly",
+   "events": 1040,
+   "pending": 346,
+   "configs": {
+    "w10_fix6": {
+     "n": 949,
+     "hits": 305,
+     "null_n": 2884,
+     "null_hits": 1054,
+     "hit_rate": 0.3214,
+     "null_hit_rate": 0.3655,
+     "spread": -0.0441
+    },
+    "w30_fix6": {
+     "n": 903,
+     "hits": 506,
+     "null_n": 2832,
+     "null_hits": 1514,
+     "hit_rate": 0.5604,
+     "null_hit_rate": 0.5346,
+     "spread": 0.0258
+    },
+    "w60_fix6": {
+     "n": 883,
+     "hits": 541,
+     "null_n": 2799,
+     "null_hits": 1609,
+     "hit_rate": 0.6127,
+     "null_hit_rate": 0.5748,
+     "spread": 0.0379
+    },
+    "w10_atr2": {
+     "n": 944,
+     "hits": 344,
+     "null_n": 2774,
+     "null_hits": 895,
+     "hit_rate": 0.3644,
+     "null_hit_rate": 0.3226,
+     "spread": 0.0418
+    },
+    "w30_atr2": {
+     "n": 919,
+     "hits": 569,
+     "null_n": 2681,
+     "null_hits": 1497,
+     "hit_rate": 0.6192,
+     "null_hit_rate": 0.5584,
+     "spread": 0.0608
+    },
+    "w60_atr2": {
+     "n": 917,
+     "hits": 605,
+     "null_n": 2670,
+     "null_hits": 1630,
+     "hit_rate": 0.6598,
+     "null_hit_rate": 0.6105,
+     "spread": 0.0493
+    }
+   }
+  },
+  {
+   "pattern": "Bull Flag",
+   "timeframe": "weekly",
+   "events": 923,
+   "pending": 246,
+   "configs": {
+    "w10_fix6": {
+     "n": 850,
+     "hits": 192,
+     "null_n": 2610,
+     "null_hits": 737,
+     "hit_rate": 0.2259,
+     "null_hit_rate": 0.2824,
+     "spread": -0.0565
+    },
+    "w30_fix6": {
+     "n": 846,
+     "hits": 268,
+     "null_n": 2588,
+     "null_hits": 976,
+     "hit_rate": 0.3168,
+     "null_hit_rate": 0.3771,
+     "spread": -0.0603
+    },
+    "w60_fix6": {
+     "n": 832,
+     "hits": 300,
+     "null_n": 2559,
+     "null_hits": 1013,
+     "hit_rate": 0.3606,
+     "null_hit_rate": 0.3959,
+     "spread": -0.0353
+    },
+    "w10_atr2": {
+     "n": 850,
+     "hits": 193,
+     "null_n": 2519,
+     "null_hits": 578,
+     "hit_rate": 0.2271,
+     "null_hit_rate": 0.2295,
+     "spread": -0.0024
+    },
+    "w30_atr2": {
+     "n": 840,
+     "hits": 279,
+     "null_n": 2483,
+     "null_hits": 864,
+     "hit_rate": 0.3321,
+     "null_hit_rate": 0.348,
+     "spread": -0.0159
+    },
+    "w60_atr2": {
+     "n": 838,
+     "hits": 301,
+     "null_n": 2476,
+     "null_hits": 913,
+     "hit_rate": 0.3592,
+     "null_hit_rate": 0.3687,
+     "spread": -0.0095
+    }
+   }
+  },
+  {
+   "pattern": "Ascending Triangle",
+   "timeframe": "daily",
+   "events": 874,
+   "pending": 253,
+   "configs": {
+    "w10_fix6": {
+     "n": 811,
+     "hits": 162,
+     "null_n": 2502,
+     "null_hits": 723,
+     "hit_rate": 0.1998,
+     "null_hit_rate": 0.289,
+     "spread": -0.0892
+    },
+    "w30_fix6": {
+     "n": 766,
+     "hits": 219,
+     "null_n": 2448,
+     "null_hits": 887,
+     "hit_rate": 0.2859,
+     "null_hit_rate": 0.3623,
+     "spread": -0.0764
+    },
+    "w60_fix6": {
+     "n": 743,
+     "hits": 235,
+     "null_n": 2432,
+     "null_hits": 927,
+     "hit_rate": 0.3163,
+     "null_hit_rate": 0.3812,
+     "spread": -0.0649
+    },
+    "w10_atr2": {
+     "n": 819,
+     "hits": 203,
+     "null_n": 2453,
+     "null_hits": 546,
+     "hit_rate": 0.2479,
+     "null_hit_rate": 0.2226,
+     "spread": 0.0253
+    },
+    "w30_atr2": {
+     "n": 794,
+     "hits": 268,
+     "null_n": 2363,
+     "null_hits": 782,
+     "hit_rate": 0.3375,
+     "null_hit_rate": 0.3309,
+     "spread": 0.0066
+    },
+    "w60_atr2": {
+     "n": 792,
+     "hits": 284,
+     "null_n": 2358,
+     "null_hits": 837,
+     "hit_rate": 0.3586,
+     "null_hit_rate": 0.355,
+     "spread": 0.0036
+    }
+   }
+  },
+  {
+   "pattern": "Rising Wedge",
+   "timeframe": "daily",
+   "events": 782,
+   "pending": 209,
+   "configs": {
+    "w10_fix6": {
+     "n": 725,
+     "hits": 289,
+     "null_n": 2210,
+     "null_hits": 852,
+     "hit_rate": 0.3986,
+     "null_hit_rate": 0.3855,
+     "spread": 0.0131
+    },
+    "w30_fix6": {
+     "n": 711,
+     "hits": 412,
+     "null_n": 2173,
+     "null_hits": 1229,
+     "hit_rate": 0.5795,
+     "null_hit_rate": 0.5656,
+     "spread": 0.0139
+    },
+    "w60_fix6": {
+     "n": 707,
+     "hits": 434,
+     "null_n": 2152,
+     "null_hits": 1291,
+     "hit_rate": 0.6139,
+     "null_hit_rate": 0.5999,
+     "spread": 0.014
+    },
+    "w10_atr2": {
+     "n": 718,
+     "hits": 271,
+     "null_n": 2152,
+     "null_hits": 807,
+     "hit_rate": 0.3774,
+     "null_hit_rate": 0.375,
+     "spread": 0.0024
+    },
+    "w30_atr2": {
+     "n": 706,
+     "hits": 416,
+     "null_n": 2093,
+     "null_hits": 1265,
+     "hit_rate": 0.5892,
+     "null_hit_rate": 0.6044,
+     "spread": -0.0152
+    },
+    "w60_atr2": {
+     "n": 704,
+     "hits": 440,
+     "null_n": 2084,
+     "null_hits": 1329,
+     "hit_rate": 0.625,
+     "null_hit_rate": 0.6377,
+     "spread": -0.0127
+    }
+   }
+  },
+  {
+   "pattern": "Falling Wedge",
+   "timeframe": "weekly",
+   "events": 722,
+   "pending": 236,
+   "configs": {
+    "w10_fix6": {
+     "n": 682,
+     "hits": 258,
+     "null_n": 2040,
+     "null_hits": 610,
+     "hit_rate": 0.3783,
+     "null_hit_rate": 0.299,
+     "spread": 0.0793
+    },
+    "w30_fix6": {
+     "n": 673,
+     "hits": 284,
+     "null_n": 1987,
+     "null_hits": 740,
+     "hit_rate": 0.422,
+     "null_hit_rate": 0.3724,
+     "spread": 0.0496
+    },
+    "w60_fix6": {
+     "n": 672,
+     "hits": 285,
+     "null_n": 1966,
+     "null_hits": 783,
+     "hit_rate": 0.4241,
+     "null_hit_rate": 0.3983,
+     "spread": 0.0258
+    },
+    "w10_atr2": {
+     "n": 658,
+     "hits": 167,
+     "null_n": 1991,
+     "null_hits": 464,
+     "hit_rate": 0.2538,
+     "null_hit_rate": 0.233,
+     "spread": 0.0208
+    },
+    "w30_atr2": {
+     "n": 622,
+     "hits": 216,
+     "null_n": 1900,
+     "null_hits": 643,
+     "hit_rate": 0.3473,
+     "null_hit_rate": 0.3384,
+     "spread": 0.0089
+    },
+    "w60_atr2": {
+     "n": 622,
+     "hits": 224,
+     "null_n": 1895,
+     "null_hits": 694,
+     "hit_rate": 0.3601,
+     "null_hit_rate": 0.3662,
+     "spread": -0.0061
+    }
+   }
+  },
+  {
+   "pattern": "Symmetrical Triangle",
+   "timeframe": "daily",
+   "events": 670,
+   "pending": 186,
+   "configs": {
+    "w10_fix6": {
+     "n": 633,
+     "hits": 239,
+     "null_n": 1904,
+     "null_hits": 689,
+     "hit_rate": 0.3776,
+     "null_hit_rate": 0.3619,
+     "spread": 0.0157
+    },
+    "w30_fix6": {
+     "n": 622,
+     "hits": 311,
+     "null_n": 1867,
+     "null_hits": 916,
+     "hit_rate": 0.5,
+     "null_hit_rate": 0.4906,
+     "spread": 0.0094
+    },
+    "w60_fix6": {
+     "n": 615,
+     "hits": 314,
+     "null_n": 1839,
+     "null_hits": 944,
+     "hit_rate": 0.5106,
+     "null_hit_rate": 0.5133,
+     "spread": -0.0027
+    },
+    "w10_atr2": {
+     "n": 622,
+     "hits": 210,
+     "null_n": 1876,
+     "null_hits": 609,
+     "hit_rate": 0.3376,
+     "null_hit_rate": 0.3246,
+     "spread": 0.013
+    },
+    "w30_atr2": {
+     "n": 605,
+     "hits": 314,
+     "null_n": 1805,
+     "null_hits": 892,
+     "hit_rate": 0.519,
+     "null_hit_rate": 0.4942,
+     "spread": 0.0248
+    },
+    "w60_atr2": {
+     "n": 605,
+     "hits": 326,
+     "null_n": 1800,
+     "null_hits": 925,
+     "hit_rate": 0.5388,
+     "null_hit_rate": 0.5139,
+     "spread": 0.0249
+    }
+   }
+  },
+  {
+   "pattern": "Head & Shoulders",
+   "timeframe": "daily",
+   "events": 669,
+   "pending": 266,
+   "configs": {
+    "w10_fix6": {
+     "n": 560,
+     "hits": 245,
+     "null_n": 1717,
+     "null_hits": 643,
+     "hit_rate": 0.4375,
+     "null_hit_rate": 0.3745,
+     "spread": 0.063
+    },
+    "w30_fix6": {
+     "n": 549,
+     "hits": 326,
+     "null_n": 1665,
+     "null_hits": 884,
+     "hit_rate": 0.5938,
+     "null_hit_rate": 0.5309,
+     "spread": 0.0629
+    },
+    "w60_fix6": {
+     "n": 547,
+     "hits": 330,
+     "null_n": 1644,
+     "null_hits": 933,
+     "hit_rate": 0.6033,
+     "null_hit_rate": 0.5675,
+     "spread": 0.0358
+    },
+    "w10_atr2": {
+     "n": 553,
+     "hits": 227,
+     "null_n": 1652,
+     "null_hits": 586,
+     "hit_rate": 0.4105,
+     "null_hit_rate": 0.3547,
+     "spread": 0.0558
+    },
+    "w30_atr2": {
+     "n": 531,
+     "hits": 325,
+     "null_n": 1575,
+     "null_hits": 901,
+     "hit_rate": 0.6121,
+     "null_hit_rate": 0.5721,
+     "spread": 0.04
+    },
+    "w60_atr2": {
+     "n": 531,
+     "hits": 337,
+     "null_n": 1573,
+     "null_hits": 950,
+     "hit_rate": 0.6347,
+     "null_hit_rate": 0.6039,
+     "spread": 0.0308
+    }
+   }
+  },
+  {
+   "pattern": "Cup & Handle",
+   "timeframe": "weekly",
+   "events": 603,
+   "pending": 132,
+   "configs": {
+    "w10_fix6": {
+     "n": 555,
+     "hits": 77,
+     "null_n": 1717,
+     "null_hits": 515,
+     "hit_rate": 0.1387,
+     "null_hit_rate": 0.2999,
+     "spread": -0.1612
+    },
+    "w30_fix6": {
+     "n": 543,
+     "hits": 136,
+     "null_n": 1691,
+     "null_hits": 663,
+     "hit_rate": 0.2505,
+     "null_hit_rate": 0.3921,
+     "spread": -0.1416
+    },
+    "w60_fix6": {
+     "n": 539,
+     "hits": 158,
+     "null_n": 1676,
+     "null_hits": 688,
+     "hit_rate": 0.2931,
+     "null_hit_rate": 0.4105,
+     "spread": -0.1174
+    },
+    "w10_atr2": {
+     "n": 562,
+     "hits": 98,
+     "null_n": 1682,
+     "null_hits": 351,
+     "hit_rate": 0.1744,
+     "null_hit_rate": 0.2087,
+     "spread": -0.0343
+    },
+    "w30_atr2": {
+     "n": 555,
+     "hits": 151,
+     "null_n": 1647,
+     "null_hits": 548,
+     "hit_rate": 0.2721,
+     "null_hit_rate": 0.3327,
+     "spread": -0.0606
+    },
+    "w60_atr2": {
+     "n": 555,
+     "hits": 163,
+     "null_n": 1643,
+     "null_hits": 592,
+     "hit_rate": 0.2937,
+     "null_hit_rate": 0.3603,
+     "spread": -0.0666
+    }
+   }
+  },
+  {
+   "pattern": "Rising Wedge",
+   "timeframe": "weekly",
+   "events": 511,
+   "pending": 139,
+   "configs": {
+    "w10_fix6": {
+     "n": 485,
+     "hits": 152,
+     "null_n": 1457,
+     "null_hits": 550,
+     "hit_rate": 0.3134,
+     "null_hit_rate": 0.3775,
+     "spread": -0.0641
+    },
+    "w30_fix6": {
+     "n": 478,
+     "hits": 272,
+     "null_n": 1428,
+     "null_hits": 801,
+     "hit_rate": 0.569,
+     "null_hit_rate": 0.5609,
+     "spread": 0.0081
+    },
+    "w60_fix6": {
+     "n": 473,
+     "hits": 301,
+     "null_n": 1416,
+     "null_hits": 841,
+     "hit_rate": 0.6364,
+     "null_hit_rate": 0.5939,
+     "spread": 0.0425
+    },
+    "w10_atr2": {
+     "n": 477,
+     "hits": 169,
+     "null_n": 1428,
+     "null_hits": 498,
+     "hit_rate": 0.3543,
+     "null_hit_rate": 0.3487,
+     "spread": 0.0056
+    },
+    "w30_atr2": {
+     "n": 459,
+     "hits": 274,
+     "null_n": 1378,
+     "null_hits": 814,
+     "hit_rate": 0.5969,
+     "null_hit_rate": 0.5907,
+     "spread": 0.0062
+    },
+    "w60_atr2": {
+     "n": 458,
+     "hits": 288,
+     "null_n": 1375,
+     "null_hits": 865,
+     "hit_rate": 0.6288,
+     "null_hit_rate": 0.6291,
+     "spread": -0.0003
+    }
+   }
+  },
+  {
+   "pattern": "Inverse Head & Shoulders",
+   "timeframe": "daily",
+   "events": 506,
+   "pending": 190,
+   "configs": {
+    "w10_fix6": {
+     "n": 475,
+     "hits": 152,
+     "null_n": 1426,
+     "null_hits": 416,
+     "hit_rate": 0.32,
+     "null_hit_rate": 0.2917,
+     "spread": 0.0283
+    },
+    "w30_fix6": {
+     "n": 457,
+     "hits": 181,
+     "null_n": 1370,
+     "null_hits": 505,
+     "hit_rate": 0.3961,
+     "null_hit_rate": 0.3686,
+     "spread": 0.0275
+    },
+    "w60_fix6": {
+     "n": 453,
+     "hits": 187,
+     "null_n": 1354,
+     "null_hits": 523,
+     "hit_rate": 0.4128,
+     "null_hit_rate": 0.3863,
+     "spread": 0.0265
+    },
+    "w10_atr2": {
+     "n": 468,
+     "hits": 135,
+     "null_n": 1388,
+     "null_hits": 336,
+     "hit_rate": 0.2885,
+     "null_hit_rate": 0.2421,
+     "spread": 0.0464
+    },
+    "w30_atr2": {
+     "n": 447,
+     "hits": 172,
+     "null_n": 1290,
+     "null_hits": 458,
+     "hit_rate": 0.3848,
+     "null_hit_rate": 0.355,
+     "spread": 0.0298
+    },
+    "w60_atr2": {
+     "n": 446,
+     "hits": 181,
+     "null_n": 1288,
+     "null_hits": 478,
+     "hit_rate": 0.4058,
+     "null_hit_rate": 0.3711,
+     "spread": 0.0347
+    }
+   }
+  },
+  {
+   "pattern": "Bear Flag",
+   "timeframe": "weekly",
+   "events": 471,
+   "pending": 177,
+   "configs": {
+    "w10_fix6": {
+     "n": 450,
+     "hits": 175,
+     "null_n": 1333,
+     "null_hits": 512,
+     "hit_rate": 0.3889,
+     "null_hit_rate": 0.3841,
+     "spread": 0.0048
+    },
+    "w30_fix6": {
+     "n": 439,
+     "hits": 226,
+     "null_n": 1284,
+     "null_hits": 695,
+     "hit_rate": 0.5148,
+     "null_hit_rate": 0.5413,
+     "spread": -0.0265
+    },
+    "w60_fix6": {
+     "n": 434,
+     "hits": 229,
+     "null_n": 1262,
+     "null_hits": 730,
+     "hit_rate": 0.5276,
+     "null_hit_rate": 0.5784,
+     "spread": -0.0508
+    },
+    "w10_atr2": {
+     "n": 436,
+     "hits": 142,
+     "null_n": 1308,
+     "null_hits": 443,
+     "hit_rate": 0.3257,
+     "null_hit_rate": 0.3387,
+     "spread": -0.013
+    },
+    "w30_atr2": {
+     "n": 411,
+     "hits": 219,
+     "null_n": 1216,
+     "null_hits": 668,
+     "hit_rate": 0.5328,
+     "null_hit_rate": 0.5493,
+     "spread": -0.0165
+    },
+    "w60_atr2": {
+     "n": 409,
+     "hits": 228,
+     "null_n": 1215,
+     "null_hits": 707,
+     "hit_rate": 0.5575,
+     "null_hit_rate": 0.5819,
+     "spread": -0.0244
+    }
+   }
+  },
+  {
+   "pattern": "Double Bottom",
+   "timeframe": "weekly",
+   "events": 322,
+   "pending": 107,
+   "configs": {
+    "w10_fix6": {
+     "n": 310,
+     "hits": 86,
+     "null_n": 932,
+     "null_hits": 311,
+     "hit_rate": 0.2774,
+     "null_hit_rate": 0.3337,
+     "spread": -0.0563
+    },
+    "w30_fix6": {
+     "n": 278,
+     "hits": 110,
+     "null_n": 906,
+     "null_hits": 364,
+     "hit_rate": 0.3957,
+     "null_hit_rate": 0.4018,
+     "spread": -0.0061
+    },
+    "w60_fix6": {
+     "n": 276,
+     "hits": 112,
+     "null_n": 896,
+     "null_hits": 376,
+     "hit_rate": 0.4058,
+     "null_hit_rate": 0.4196,
+     "spread": -0.0138
+    },
+    "w10_atr2": {
+     "n": 311,
+     "hits": 70,
+     "null_n": 921,
+     "null_hits": 237,
+     "hit_rate": 0.2251,
+     "null_hit_rate": 0.2573,
+     "spread": -0.0322
+    },
+    "w30_atr2": {
+     "n": 285,
+     "hits": 99,
+     "null_n": 864,
+     "null_hits": 318,
+     "hit_rate": 0.3474,
+     "null_hit_rate": 0.3681,
+     "spread": -0.0207
+    },
+    "w60_atr2": {
+     "n": 283,
+     "hits": 106,
+     "null_n": 863,
+     "null_hits": 337,
+     "hit_rate": 0.3746,
+     "null_hit_rate": 0.3905,
+     "spread": -0.0159
+    }
+   }
+  },
+  {
+   "pattern": "Symmetrical Triangle",
+   "timeframe": "weekly",
+   "events": 305,
+   "pending": 77,
+   "configs": {
+    "w10_fix6": {
+     "n": 281,
+     "hits": 112,
+     "null_n": 859,
+     "null_hits": 303,
+     "hit_rate": 0.3986,
+     "null_hit_rate": 0.3527,
+     "spread": 0.0459
+    },
+    "w30_fix6": {
+     "n": 278,
+     "hits": 137,
+     "null_n": 845,
+     "null_hits": 406,
+     "hit_rate": 0.4928,
+     "null_hit_rate": 0.4805,
+     "spread": 0.0123
+    },
+    "w60_fix6": {
+     "n": 278,
+     "hits": 140,
+     "null_n": 834,
+     "null_hits": 430,
+     "hit_rate": 0.5036,
+     "null_hit_rate": 0.5156,
+     "spread": -0.012
+    },
+    "w10_atr2": {
+     "n": 273,
+     "hits": 75,
+     "null_n": 828,
+     "null_hits": 245,
+     "hit_rate": 0.2747,
+     "null_hit_rate": 0.2959,
+     "spread": -0.0212
+    },
+    "w30_atr2": {
+     "n": 266,
+     "hits": 118,
+     "null_n": 804,
+     "null_hits": 387,
+     "hit_rate": 0.4436,
+     "null_hit_rate": 0.4813,
+     "spread": -0.0377
+    },
+    "w60_atr2": {
+     "n": 266,
+     "hits": 129,
+     "null_n": 802,
+     "null_hits": 412,
+     "hit_rate": 0.485,
+     "null_hit_rate": 0.5137,
+     "spread": -0.0287
+    }
+   }
+  },
+  {
+   "pattern": "Head & Shoulders",
+   "timeframe": "weekly",
+   "events": 181,
+   "pending": 72,
+   "configs": {
+    "w10_fix6": {
+     "n": 145,
+     "hits": 57,
+     "null_n": 461,
+     "null_hits": 183,
+     "hit_rate": 0.3931,
+     "null_hit_rate": 0.397,
+     "spread": -0.0039
+    },
+    "w30_fix6": {
+     "n": 143,
+     "hits": 80,
+     "null_n": 454,
+     "null_hits": 261,
+     "hit_rate": 0.5594,
+     "null_hit_rate": 0.5749,
+     "spread": -0.0155
+    },
+    "w60_fix6": {
+     "n": 143,
+     "hits": 83,
+     "null_n": 450,
+     "null_hits": 273,
+     "hit_rate": 0.5804,
+     "null_hit_rate": 0.6067,
+     "spread": -0.0263
+    },
+    "w10_atr2": {
+     "n": 147,
+     "hits": 59,
+     "null_n": 428,
+     "null_hits": 150,
+     "hit_rate": 0.4014,
+     "null_hit_rate": 0.3505,
+     "spread": 0.0509
+    },
+    "w30_atr2": {
+     "n": 142,
+     "hits": 91,
+     "null_n": 419,
+     "null_hits": 233,
+     "hit_rate": 0.6408,
+     "null_hit_rate": 0.5561,
+     "spread": 0.0847
+    },
+    "w60_atr2": {
+     "n": 142,
+     "hits": 98,
+     "null_n": 418,
+     "null_hits": 244,
+     "hit_rate": 0.6901,
+     "null_hit_rate": 0.5837,
+     "spread": 0.1064
+    }
+   }
+  },
+  {
+   "pattern": "Ascending Triangle",
+   "timeframe": "weekly",
+   "events": 154,
+   "pending": 39,
+   "configs": {
+    "w10_fix6": {
+     "n": 146,
+     "hits": 13,
+     "null_n": 443,
+     "null_hits": 136,
+     "hit_rate": 0.089,
+     "null_hit_rate": 0.307,
+     "spread": -0.218
+    },
+    "w30_fix6": {
+     "n": 143,
+     "hits": 19,
+     "null_n": 434,
+     "null_hits": 168,
+     "hit_rate": 0.1329,
+     "null_hit_rate": 0.3871,
+     "spread": -0.2542
+    },
+    "w60_fix6": {
+     "n": 142,
+     "hits": 19,
+     "null_n": 430,
+     "null_hits": 174,
+     "hit_rate": 0.1338,
+     "null_hit_rate": 0.4047,
+     "spread": -0.2709
+    },
+    "w10_atr2": {
+     "n": 144,
+     "hits": 22,
+     "null_n": 435,
+     "null_hits": 98,
+     "hit_rate": 0.1528,
+     "null_hit_rate": 0.2253,
+     "spread": -0.0725
+    },
+    "w30_atr2": {
+     "n": 144,
+     "hits": 25,
+     "null_n": 422,
+     "null_hits": 134,
+     "hit_rate": 0.1736,
+     "null_hit_rate": 0.3175,
+     "spread": -0.1439
+    },
+    "w60_atr2": {
+     "n": 144,
+     "hits": 28,
+     "null_n": 420,
+     "null_hits": 141,
+     "hit_rate": 0.1944,
+     "null_hit_rate": 0.3357,
+     "spread": -0.1413
+    }
+   }
+  },
+  {
+   "pattern": "Inverse Head & Shoulders",
+   "timeframe": "weekly",
+   "events": 131,
+   "pending": 30,
+   "configs": {
+    "w10_fix6": {
+     "n": 128,
+     "hits": 31,
+     "null_n": 390,
+     "null_hits": 132,
+     "hit_rate": 0.2422,
+     "null_hit_rate": 0.3385,
+     "spread": -0.0963
+    },
+    "w30_fix6": {
+     "n": 125,
+     "hits": 45,
+     "null_n": 385,
+     "null_hits": 154,
+     "hit_rate": 0.36,
+     "null_hit_rate": 0.4,
+     "spread": -0.04
+    },
+    "w60_fix6": {
+     "n": 120,
+     "hits": 48,
+     "null_n": 380,
+     "null_hits": 154,
+     "hit_rate": 0.4,
+     "null_hit_rate": 0.4053,
+     "spread": -0.0053
+    },
+    "w10_atr2": {
+     "n": 128,
+     "hits": 26,
+     "null_n": 385,
+     "null_hits": 96,
+     "hit_rate": 0.2031,
+     "null_hit_rate": 0.2494,
+     "spread": -0.0463
+    },
+    "w30_atr2": {
+     "n": 124,
+     "hits": 45,
+     "null_n": 370,
+     "null_hits": 128,
+     "hit_rate": 0.3629,
+     "null_hit_rate": 0.3459,
+     "spread": 0.017
+    },
+    "w60_atr2": {
+     "n": 123,
+     "hits": 48,
+     "null_n": 369,
+     "null_hits": 130,
+     "hit_rate": 0.3902,
+     "null_hit_rate": 0.3523,
+     "spread": 0.0379
+    }
+   }
+  },
+  {
+   "pattern": "Descending Triangle",
+   "timeframe": "daily",
+   "events": 120,
+   "pending": 46,
+   "configs": {
+    "w10_fix6": {
+     "n": 112,
+     "hits": 18,
+     "null_n": 342,
+     "null_hits": 130,
+     "hit_rate": 0.1607,
+     "null_hit_rate": 0.3801,
+     "spread": -0.2194
+    },
+    "w30_fix6": {
+     "n": 103,
+     "hits": 57,
+     "null_n": 329,
+     "null_hits": 188,
+     "hit_rate": 0.5534,
+     "null_hit_rate": 0.5714,
+     "spread": -0.018
+    },
+    "w60_fix6": {
+     "n": 96,
+     "hits": 62,
+     "null_n": 325,
+     "null_hits": 195,
+     "hit_rate": 0.6458,
+     "null_hit_rate": 0.6,
+     "spread": 0.0458
+    },
+    "w10_atr2": {
+     "n": 114,
+     "hits": 44,
+     "null_n": 335,
+     "null_hits": 114,
+     "hit_rate": 0.386,
+     "null_hit_rate": 0.3403,
+     "spread": 0.0457
+    },
+    "w30_atr2": {
+     "n": 112,
+     "hits": 67,
+     "null_n": 316,
+     "null_hits": 174,
+     "hit_rate": 0.5982,
+     "null_hit_rate": 0.5506,
+     "spread": 0.0476
+    },
+    "w60_atr2": {
+     "n": 112,
+     "hits": 68,
+     "null_n": 314,
+     "null_hits": 183,
+     "hit_rate": 0.6071,
+     "null_hit_rate": 0.5828,
+     "spread": 0.0243
+    }
+   }
+  },
+  {
+   "pattern": "Rectangle Range",
+   "timeframe": "weekly",
+   "events": 102,
+   "pending": 54,
+   "configs": {
+    "w10_fix6": {
+     "n": 75,
+     "hits": 8,
+     "null_n": 257,
+     "null_hits": 88,
+     "hit_rate": 0.1067,
+     "null_hit_rate": 0.3424,
+     "spread": -0.2357
+    },
+    "w30_fix6": {
+     "n": 67,
+     "hits": 22,
+     "null_n": 250,
+     "null_hits": 111,
+     "hit_rate": 0.3284,
+     "null_hit_rate": 0.444,
+     "spread": -0.1156
+    },
+    "w60_fix6": {
+     "n": 63,
+     "hits": 23,
+     "null_n": 247,
+     "null_hits": 115,
+     "hit_rate": 0.3651,
+     "null_hit_rate": 0.4656,
+     "spread": -0.1005
+    },
+    "w10_atr2": {
+     "n": 75,
+     "hits": 21,
+     "null_n": 245,
+     "null_hits": 65,
+     "hit_rate": 0.28,
+     "null_hit_rate": 0.2653,
+     "spread": 0.0147
+    },
+    "w30_atr2": {
+     "n": 72,
+     "hits": 27,
+     "null_n": 239,
+     "null_hits": 95,
+     "hit_rate": 0.375,
+     "null_hit_rate": 0.3975,
+     "spread": -0.0225
+    },
+    "w60_atr2": {
+     "n": 72,
+     "hits": 28,
+     "null_n": 237,
+     "null_hits": 98,
+     "hit_rate": 0.3889,
+     "null_hit_rate": 0.4135,
+     "spread": -0.0246
+    }
+   }
+  },
+  {
+   "pattern": "Descending Triangle",
+   "timeframe": "weekly",
+   "events": 5,
+   "pending": 1,
+   "configs": {
+    "w10_fix6": {
+     "n": 5,
+     "hits": 0,
+     "null_n": 15,
+     "null_hits": 8,
+     "hit_rate": 0.0,
+     "null_hit_rate": 0.5333,
+     "spread": -0.5333
+    },
+    "w30_fix6": {
+     "n": 4,
+     "hits": 2,
+     "null_n": 14,
+     "null_hits": 9,
+     "hit_rate": 0.5,
+     "null_hit_rate": 0.6429,
+     "spread": -0.1429
+    },
+    "w60_fix6": {
+     "n": 4,
+     "hits": 2,
+     "null_n": 14,
+     "null_hits": 9,
+     "hit_rate": 0.5,
+     "null_hit_rate": 0.6429,
+     "spread": -0.1429
+    },
+    "w10_atr2": {
+     "n": 5,
+     "hits": 2,
+     "null_n": 15,
+     "null_hits": 8,
+     "hit_rate": 0.4,
+     "null_hit_rate": 0.5333,
+     "spread": -0.1333
+    },
+    "w30_atr2": {
+     "n": 5,
+     "hits": 3,
+     "null_n": 15,
+     "null_hits": 8,
+     "hit_rate": 0.6,
+     "null_hit_rate": 0.5333,
+     "spread": 0.0667
+    },
+    "w60_atr2": {
+     "n": 5,
+     "hits": 3,
+     "null_n": 15,
+     "null_hits": 8,
+     "hit_rate": 0.6,
+     "null_hit_rate": 0.5333,
+     "spread": 0.0667
+    }
+   }
+  }
+ ]
+}
