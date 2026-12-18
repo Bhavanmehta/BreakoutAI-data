@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-18T12:36:31+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = resistance x 0.94 (~6% below the trigger); relative-strength calls floored at 1.5x the 10-day ATR below the trigger",
+  "ruler_id": "104892c8",
+  "ruler": {
+    "m": "flat",
+    "f": 0.94,
+    "w": 10
+  },
+  "code_rev": "410b0475f",
+  "graded_under": {
+    "unstamped": 2400,
+    "104892c8": 1814
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 4214,
+  "followed_through": 1572,
+  "hit_rate": 0.373,
+  "pending": 802,
+  "live_calls_logged": 12896,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-12-04",
+      "symbol": "360ONE",
+      "price": 1220.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "AARTIPHARM",
+      "price": 1119.5,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ABCAPITAL",
+      "price": 421.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ACUTAAS",
+      "price": 4179.9,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ARFIN",
+      "price": 113.82,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "AVTNPL",
+      "price": 106.6,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "AXISBANK",
+      "price": 1443.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "BANKBARODA",
+      "price": 289.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "BANKINDIA",
+      "price": 168.59,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "CANTABIL",
+      "price": 276.91,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "CHEMPLASTS",
+      "price": 272.8,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "COFORGE",
+      "price": 2122.0,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "EIMCOELECO",
+      "price": 2877.8,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "HCLTECH",
+      "price": 1438.8,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "INOXINDIA",
+      "price": 2310.2,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "KFINTECH",
+      "price": 982.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "KOPRAN",
+      "price": 301.35,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "MAGADSUGAR",
+      "price": 627.15,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "MAHABANK",
+      "price": 99.99,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "MAXHEALTH",
+      "price": 1087.8,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    }
+  ]
+}
