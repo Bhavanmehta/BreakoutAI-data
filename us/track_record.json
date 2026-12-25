@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-25T21:53:49+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = 1.5x the 10-day ATR below the trigger, clamped 4-12% of price",
+  "ruler_id": "8aa28a9c",
+  "ruler": {
+    "m": "atr",
+    "k": 1.5,
+    "lo": 4.0,
+    "hi": 12.0,
+    "w": 10
+  },
+  "code_rev": "5305c91b1",
+  "graded_under": {
+    "unstamped": 15770,
+    "8aa28a9c": 5417
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 21187,
+  "followed_through": 6262,
+  "hit_rate": 0.296,
+  "pending": 3573,
+  "live_calls_logged": 50805,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-12-10",
+      "symbol": "AHR",
+      "price": 61.31,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AMTM",
+      "price": 24.87,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ATHM",
+      "price": 22.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "BAH",
+      "price": 109.76,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CHA",
+      "price": 12.9,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CHD",
+      "price": 111.66,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CHT",
+      "price": 51.49,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CNK",
+      "price": 40.07,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CRAI",
+      "price": 234.88,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "FORTY",
+      "price": 126.26,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "FRHC",
+      "price": 189.17,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GCL",
+      "price": 1.75,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GDYN",
+      "price": 14.89,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GRX",
+      "price": 10.27,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "HTHT",
+      "price": 53.63,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "III",
+      "price": 6.39,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "JXG",
+      "price": 15.08,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "KNTK",
+      "price": 58.36,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "LAMR",
+      "price": 155.65,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "LFST",
+      "price": 14.38,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    }
+  ]
+}

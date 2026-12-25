@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-24T12:58:06+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = resistance x 0.94 (~6% below the trigger); relative-strength calls floored at 1.5x the 10-day ATR below the trigger",
+  "ruler_id": "104892c8",
+  "ruler": {
+    "m": "flat",
+    "f": 0.94,
+    "w": 10
+  },
+  "code_rev": "6a1763407",
+  "graded_under": {
+    "unstamped": 2403,
+    "104892c8": 1954
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 4357,
+  "followed_through": 1617,
+  "hit_rate": 0.371,
+  "pending": 784,
+  "live_calls_logged": 13271,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-12-10",
+      "symbol": "AAREYDRUGS",
+      "price": 117.21,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AARTIPHARM",
+      "price": 1165.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AEGISVOPAK",
+      "price": 313.6,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ARIS",
+      "price": 205.95,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ASTRAMICRO",
+      "price": 1796.1,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "BANKBARODA",
+      "price": 294.8,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "BEARDSELL",
+      "price": 31.78,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "BEL",
+      "price": 419.3,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CANTABIL",
+      "price": 278.78,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CENTRALBK",
+      "price": 35.89,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CHALET",
+      "price": 885.9,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "COFORGE",
+      "price": 2235.0,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "COROMANDEL",
+      "price": 2028.3,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "DRREDDY",
+      "price": 1417.0,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "EIHOTEL",
+      "price": 356.35,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ENRIN",
+      "price": 3414.0,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GAIL",
+      "price": 201.38,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GEOJITFSL",
+      "price": 81.17,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GHCLTEXTIL",
+      "price": 157.24,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "GRASIM",
+      "price": 3171.1,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    }
+  ]
+}
