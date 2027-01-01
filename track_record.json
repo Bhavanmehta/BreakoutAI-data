@@ -1,0 +1,206 @@
+{
+  "generated_at": "2027-01-01T12:42:10+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = resistance x 0.94 (~6% below the trigger); relative-strength calls floored at 1.5x the 10-day ATR below the trigger",
+  "ruler_id": "104892c8",
+  "ruler": {
+    "m": "flat",
+    "f": 0.94,
+    "w": 10
+  },
+  "code_rev": "ce2e94de2",
+  "graded_under": {
+    "unstamped": 2406,
+    "104892c8": 2155
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 4561,
+  "followed_through": 1690,
+  "hit_rate": 0.371,
+  "pending": 726,
+  "live_calls_logged": 13663,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-12-17",
+      "symbol": "360ONE",
+      "price": 1263.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AAREYDRUGS",
+      "price": 119.26,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ACE",
+      "price": 1342.6,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AEGISVOPAK",
+      "price": 311.9,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AETHER",
+      "price": 1993.9,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AKUMS",
+      "price": 920.2,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "APLLTD",
+      "price": 1125.7,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ARIS",
+      "price": 210.61,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AUROPHARMA",
+      "price": 1916.1,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AVTNPL",
+      "price": 109.61,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "BHEL",
+      "price": 455.7,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "BIOCON",
+      "price": 430.0,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CENTUM",
+      "price": 4895.1,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CHALET",
+      "price": 910.6,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "COROMANDEL",
+      "price": 2095.5,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CRAFTSMAN",
+      "price": 13433.0,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "DIVISLAB",
+      "price": 12734.0,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "FAZE3Q",
+      "price": 669.1,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "GKWLIMITED",
+      "price": 1678.9,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "GMMPFAUDLR",
+      "price": 1610.1,
+      "score": "medium",
+      "source": "live",
+      "worked": false,
+      "ruler": "104892c8"
+    }
+  ]
+}

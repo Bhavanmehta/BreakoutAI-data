@@ -1,0 +1,208 @@
+{
+  "generated_at": "2027-01-01T21:51:47+00:00",
+  "horizon_days": 10,
+  "stop_loss_fraction": 0.94,
+  "stop_model": "stop = 1.5x the 10-day ATR below the trigger, clamped 4-12% of price",
+  "ruler_id": "8aa28a9c",
+  "ruler": {
+    "m": "atr",
+    "k": 1.5,
+    "lo": 4.0,
+    "hi": 12.0,
+    "w": 10
+  },
+  "code_rev": "c8a472184",
+  "graded_under": {
+    "unstamped": 15766,
+    "8aa28a9c": 5636
+  },
+  "criterion": "hit +1R (risk-defined target) before the stop, within 10 trading days",
+  "actionable_evaluated": 21402,
+  "followed_through": 6228,
+  "hit_rate": 0.291,
+  "pending": 3737,
+  "live_calls_logged": 52217,
+  "note": "Includes a walk-forward simulation of recent history (source=simulated); live daily calls accumulate from now on.",
+  "recent": [
+    {
+      "date": "2026-12-16",
+      "symbol": "A",
+      "price": 183.41,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ABLV",
+      "price": 2.92,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ADPT",
+      "price": 32.33,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ANET",
+      "price": 204.11,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "APP",
+      "price": 448.21,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ATEN",
+      "price": 39.71,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ATRO",
+      "price": 71.79,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "AVPT",
+      "price": 18.63,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "AZTA",
+      "price": 48.87,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CDNA",
+      "price": 87.45,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CHCT",
+      "price": 15.42,
+      "score": "medium",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CTKB",
+      "price": 6.7,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CVLT",
+      "price": 173.18,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "DGICB",
+      "price": 35.54,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "DHR",
+      "price": 231.24,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "DPZ",
+      "price": 362.06,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "DUOL",
+      "price": 164.4,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "EE",
+      "price": 39.89,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ENOV",
+      "price": 28.28,
+      "score": "high",
+      "source": "live",
+      "worked": false,
+      "ruler": "8aa28a9c"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ESLT",
+      "price": 820.81,
+      "score": "high",
+      "source": "live",
+      "worked": true,
+      "ruler": "8aa28a9c"
+    }
+  ]
+}

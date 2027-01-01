@@ -1,0 +1,46 @@
+{
+ "generated_at": "2027-01-01T21:52:13+00:00",
+ "market": "US",
+ "as_of_date": "2026-12-31",
+ "episodes_published": 6081,
+ "episodes_graded": 5715,
+ "episodes_skipped": 366,
+ "note": "Parallel regrade of the SAME published calls under alternative exit rules. Matched samples: each comparison row uses only episodes resolved under BOTH rules, so columns are apples-to-apples. Diagnostic only -- the official ledger and win rate are unchanged.",
+ "caveat": "Young-ledger bias: until enough calls are >=30 bars old, the h30 matched sample over-represents stopped trades (a stop is the only way to resolve early), which understates the no-target variants. Read edges only once matched_n is well past ~100.",
+ "variants": {
+  "no_target_h10": {
+   "horizon_bars": 10,
+   "matched_n": 5612,
+   "production": {
+    "n": 5612,
+    "win_rate_pct": 44.4,
+    "mean_r": -0.097,
+    "sum_r": -544.4
+   },
+   "alternative": {
+    "n": 5612,
+    "win_rate_pct": 37.1,
+    "mean_r": -0.161,
+    "sum_r": -901.5
+   },
+   "mean_r_edge": -0.064
+  },
+  "no_target_h30": {
+   "horizon_bars": 30,
+   "matched_n": 5263,
+   "production": {
+    "n": 5263,
+    "win_rate_pct": 41.8,
+    "mean_r": -0.145,
+    "sum_r": -764.0
+   },
+   "alternative": {
+    "n": 5263,
+    "win_rate_pct": 21.8,
+    "mean_r": -0.385,
+    "sum_r": -2026.8
+   },
+   "mean_r_edge": -0.24
+  }
+ }
+}
